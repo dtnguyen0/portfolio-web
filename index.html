@@ -2,11 +2,39 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>David Nguyen's Portfolio</title>
+    <title>David Nguyen | Software Engineer</title>
+    <meta
+      name="description"
+      content="David Nguyen studies Computer Science at the University of Michigan and builds scalable systems across backend, infrastructure, distributed systems, data, and networking."
+    />
+    <link rel="canonical" href="https://davidn.dev/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#071a28" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://davidn.dev/" />
+    <meta property="og:title" content="David Nguyen | Software Engineer" />
+    <meta
+      property="og:description"
+      content="Computer Science at the University of Michigan. Backend, infrastructure, distributed systems, data, and networking."
+    />
+    <meta property="og:image" content="https://davidn.dev/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script>
+      // Runs before first paint so the saved theme never flashes.
+      (function () {
+        var saved = null
+        try {
+          saved = localStorage.getItem('theme')
+        } catch (e) {}
+        var dark = matchMedia('(prefers-color-scheme: dark)').matches
+        document.documentElement.dataset.theme = saved || (dark ? 'dark' : 'light')
+      })()
+    </script>
   </head>
-  <body class="bg-[#15171a]">
+  <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

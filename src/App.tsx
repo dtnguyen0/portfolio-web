@@ -1,24 +1,23 @@
-import Header from './Header/Header.tsx'
-import Footer from './Footer/Footer.tsx'
-import Profile from './Profile/Profile.tsx'
-import About from './About/About.tsx'
-import Experiences from './Experiences/Experiences.tsx'
-import Projects from './Projects/Projects.tsx'
+import About from './components/About'
+import Experience from './components/Experience'
+import Footer from './components/Footer'
+import Header from './components/Header'
+import Hero from './components/Hero'
+import Projects from './components/Projects'
+import Skills from './components/Skills'
 
-function App() {
-
+export default function App() {
   return (
     <>
       <Header />
-      <Profile />
-      <div className="mx-24">
+      <main id="main">
+        <Hero />
         <About />
-        <Experiences />
+        <Experience />
         <Projects />
-      </div>
+        <Skills />
+      </main>
       <Footer />
     </>
   )
 }
-
-export default App
