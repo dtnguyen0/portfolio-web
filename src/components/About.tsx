@@ -1,9 +1,31 @@
 import headshot from '../assets/headshot.webp'
 import michiganLogo from '../assets/michigan-engineering.webp'
 import { courses } from '../data/courses'
-import { about, education, profile } from '../data/profile'
+import { about, education, playlist, profile } from '../data/profile'
 import CourseCard from './CourseCard'
 import Section from './Section'
+
+/** Links the words "my playlist" wherever they appear in a paragraph. */
+function withPlaylistLink(paragraph: string) {
+  const phrase = 'my playlist'
+  const start = paragraph.indexOf(phrase)
+  if (start === -1) return paragraph
+
+  return (
+    <>
+      {paragraph.slice(0, start)}
+      <a
+        href={playlist}
+        target="_blank"
+        rel="noopener"
+        className="font-medium text-accent underline underline-offset-4 hover:text-ink"
+      >
+        {phrase}
+      </a>
+      {paragraph.slice(start + phrase.length)}
+    </>
+  )
+}
 
 export default function About() {
   const [lead, ...rest] = about
@@ -15,7 +37,7 @@ export default function About() {
           <p className="text-xl leading-relaxed md:text-2xl md:leading-normal">{lead}</p>
           {rest.map((paragraph) => (
             <p key={paragraph} className="text-muted">
-              {paragraph}
+              {withPlaylistLink(paragraph)}
             </p>
           ))}
         </div>

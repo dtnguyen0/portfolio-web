@@ -8,9 +8,12 @@ export const profile = {
   resume: '/David_Nguyen_Resume.pdf',
 }
 
+export const playlist = 'https://open.spotify.com/playlist/5PC9dcp81Qm7VIl5LlWjAb'
+
+/** The words "my playlist" link to the playlist above. */
 export const about = [
   'I am passionate about building scalable systems, with a specialty in backend, infrastructure, distributed systems, data, and networking. I enjoy optimizing and improving scalability with software that is close to the machine that can benefit many users.',
-  'For fun, I connect with other students from Michigan and back home in Maryland by cutting hair, which I have been doing since the very start of the pandemic. I also love to listen to music, with over 2.7k different songs in my playlist and over 40 different genres!',
+  'For fun, I connect with other students from Michigan and back home in Maryland by cutting hair, which I have been doing since the very start of the pandemic. I also love to listen to music, with over 3k different songs in my playlist and over 40 different genres!',
 ]
 
 export const education = {
