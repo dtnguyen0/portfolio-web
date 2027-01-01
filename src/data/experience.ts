@@ -5,6 +5,7 @@ import n2k from '../assets/companies/n2k.webp'
 import resilienx from '../assets/companies/resilienx.webp'
 import roadsr from '../assets/companies/roadsr.webp'
 import springbrook from '../assets/companies/springbrook.webp'
+import michigan from '../assets/michigan-engineering.webp'
 
 export interface Role {
   company: string
@@ -31,6 +32,13 @@ export const roles: Role[] = [
     logo: resilienx,
     location: 'Ann Arbor, MI',
     dates: { start: '2027-01', end: '2027-05' },
+  },
+  {
+    company: 'University of Michigan',
+    title: 'Research Intern',
+    logo: michigan,
+    location: 'Ann Arbor, MI',
+    dates: { start: '2026-05', end: '2026-12' },
   },
   {
     company: 'Exar North Group',

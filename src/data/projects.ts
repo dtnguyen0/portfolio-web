@@ -15,12 +15,6 @@ export const projects: Project[] = [
     stack: ['Go'],
   },
   {
-    name: 'Gigaflow',
-    summary:
-      'A deployment of the Gigaflow virtual switch cache that runs on ordinary CPUs. It moves traffic between virtual machines through Open vSwitch and DPDK to study how packets are processed at high speed.',
-    stack: ['C', 'Linux'],
-  },
-  {
     name: 'Network File Server',
     summary:
       'A multi-threaded file server that lets many clients read and write files over a network. Each request runs on its own thread, with locking that keeps files correct under heavy load.',
